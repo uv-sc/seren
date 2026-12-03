@@ -20,4 +20,4 @@ used by the user are separate services with their own policies.
 Users can disconnect Trakt from Seren or revoke Seren's authorization through
 their Trakt account. Disconnecting does not remove data already stored by Trakt.
 
-## Trakt notice. Seren uses Trakt but is not endorsed or certified by Trakt.**
+## Trakt notice. Seren uses Trakt but is not endorsed or certified by Trakt.
